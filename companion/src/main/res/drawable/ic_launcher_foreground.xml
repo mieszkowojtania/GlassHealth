@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Retro Heart Monitor Frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#26A65B"
+        android:strokeWidth="2"
+        android:pathData="M34,36 C34,26 45,22 54,31 C63,22 74,26 74,36 C74,49 54,64 54,64 C54,64 34,49 34,36 Z" />
+    <!-- ECG Heart Rate Pulse Waveform -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00FF66"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M18,54 L34,54 L39,46 L44,62 L49,26 L55,76 L60,48 L65,56 L70,54 L90,54" />
+    <!-- Bright Phosphor Pulse Peak Dots -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M49,26 A2.5,2.5 0 1,1 49,25.99 Z M55,76 A2.5,2.5 0 1,1 55,75.99 Z" />
+    <!-- Corner HUD Brackets -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#45E685"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:pathData="M24,30 L24,24 L30,24 M84,30 L84,24 L78,24 M24,78 L24,84 L30,84 M84,78 L84,84 L78,84" />
+</vector>

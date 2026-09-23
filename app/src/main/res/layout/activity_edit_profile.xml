@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_crt_screen"
+    android:fillViewport="true"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:paddingBottom="12dp"
+            android:text="[ EDIT SUBJECT PROFILE ]"
+            android:textColor="@color/crt_green_bright"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="Title:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:hint="Title"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright"
+            android:textColorHint="@color/crt_green_dark" />
+
+        <!-- Height -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Height:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:hint="Height"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright"
+            android:textColorHint="@color/crt_green_dark" />
+
+        <!-- Age -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Age:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:hint="Age"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright"
+            android:textColorHint="@color/crt_green_dark" />
+
+        <!-- Badge ID -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Badge ID:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etBadgeId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:hint="Badge ID"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright"
+            android:textColorHint="@color/crt_green_dark" />
+
+        <!-- Telemetry Data Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            android:text="[ TELEMETRY DATA ]"
+            android:textColor="@color/crt_green_bright"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Heart Rate -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="Heart Rate:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etHeartRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Blood Pressure -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Blood Pressure:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etBloodPressure"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Body Temperature -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Body Temperature:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etBodyTemperature"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Respiratory Rate -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Respiratory Rate:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etRespiratoryRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Blood Volume -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Blood Volume:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etBloodVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Hydration -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Hydration:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etHydration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Glass Battery -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Glass Battery (%):"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etGlassBattery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="number"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Phone Battery -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Phone Battery (%):"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etPhoneBattery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="number"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Brain Activity -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Brain Activity:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etBrainActivity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Stomach -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Stomach:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etStomach"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Weight -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Weight:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Sleep Stage -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Sleep Stage:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etSleep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Radiation -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Radiation:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etRadiation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Oxygen -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="Oxygen:"
+            android:textColor="@color/crt_green_dim" />
+
+        <EditText
+            android:id="@+id/etOxygen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_crt_input"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:fontFamily="monospace"
+            android:inputType="text"
+            android:padding="8dp"
+            android:textColor="@color/crt_green_bright" />
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="16dp">
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_crt_button"
+                android:focusable="true"
+                android:fontFamily="monospace"
+                android:text="SAVE"
+                android:textColor="@color/crt_green_bright"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_crt_button"
+                android:focusable="true"
+                android:fontFamily="monospace"
+                android:text="CANCEL"
+                android:textColor="@color/crt_green_bright"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

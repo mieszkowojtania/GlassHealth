@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Google Glass Frame HUD Monocle Outline -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00FF66"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24,42 L84,42 M56,42 L56,66 L82,66 L82,42" />
+    <!-- HUD Target Viewfinder Circle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#45E685"
+        android:strokeWidth="2"
+        android:pathData="M54,54 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" />
+    <!-- HUD Crosshair Reticle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00FF66"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,26 L54,32 M54,76 L54,82 M26,54 L32,54 M76,54 L82,54" />
+    <!-- Center HUD Glowing Dot -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M54,54 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Corner HUD Bracket Ticks -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#26A65B"
+        android:strokeWidth="2"
+        android:strokeLineCap="square"
+        android:pathData="M22,28 L22,22 L28,22 M86,28 L86,22 L80,22 M22,80 L22,86 L28,86 M86,80 L86,86 L80,86" />
+</vector>
